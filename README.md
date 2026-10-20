@@ -112,18 +112,33 @@ print(me.motto())
 
 ---
 
-## 📈 Activity Graph
-
-<div align="center">
-
-[![Shivabala's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=shiva-sb&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github.com/shiva-sb)
-
-</div>
-
----
-
 
 ## 💼 Work Experience
+
+<details>
+<summary><b>🏢 ConnektCapital — Full-Time Employee</b> &nbsp;|&nbsp; Aug 12, 2026 – Present &nbsp;|&nbsp; 📍 India</summary>
+
+<br/>
+
+> ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Software Development](https://img.shields.io/badge/Software-Development-blue?style=flat-square)
+
+- 🚀 Transitioned from an internship to a full-time role at **ConnektCapital**, continuing to contribute to software development projects.
+- 💻 Develop, maintain, and improve application features.
+- 🤝 Collaborate with team members to deliver quality software solutions and follow development best practices.
+- 🌱 Continue expanding technical expertise while contributing to real-world projects.
+
+</details>
+
+<details>
+<summary><b>🏢 ConnektCapital — Intern</b> &nbsp;|&nbsp; 📍 India</summary>
+
+<br/>
+
+- 💻 Gained hands-on experience working on software development projects in a professional environment.
+- 📚 Developed practical technical skills and learned industry-standard development workflows.
+- 🤝 Collaborated with team members, gaining experience in teamwork, problem-solving, and project delivery.
+
+</details>
 
 <details>
 <summary><b>🏢 Daydreams Solution — React Development Intern</b> &nbsp;|&nbsp; Jun 2025 – Jul 2025 &nbsp;|&nbsp; 📍 India</summary>
@@ -139,31 +154,6 @@ print(me.motto())
 
 </details>
 
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-| Project | Stack | Highlights |
-|:--------|:------|:-----------|
-| 📋 **[Task Management App](https://github.com/shiva-sb)** | React · Node.js · Express · PostgreSQL · Sequelize · JWT · Material UI · Chart.js | Full-stack MERN-style app with JWT auth, REST APIs, CRUD operations & status tracking (Todo / In Progress / Done) |
-| 💰 **[FinDash: Financial Dashboard](https://github.com/shiva-sb)** | React · Vite · Tailwind CSS · React Router · Real-time APIs | Dynamic dashboard with real-time financial metrics, state management & fully responsive UI |
-| 🎬 **[Movie Site](https://github.com/shiva-sb)** | React · Vite · REST API · Component Architecture | SPA with API-driven content, robust loading & error handling, and clean modern styling |
-
-</div>
-
----
-
-## 🌱 Currently Learning
-
-```
-🤖 Machine Learning      → Supervised Learning, Neural Networks, Model Evaluation
-🏗️  System Design         → Scalability, Caching, Load Balancing, Microservices
-🔷 TypeScript             → Type Safety, Interfaces, Generics, Advanced Patterns
-⚡ Advanced React         → Performance Optimization, Custom Hooks, Context API
-📊 Data Science           → Seaborn, Advanced Matplotlib, Feature Engineering
-```
 
 ---
 
@@ -173,7 +163,7 @@ print(me.motto())
 
 | 🎓 Degree | 🏛️ Institution | 📅 Year | 📊 Score |
 |:----------|:--------------|:--------|:---------|
-| B.E. Computer Science & Engineering (AI & ML) | Annamalai University | 2022 – Present | Pursuing |
+| B.E. Computer Science & Engineering (AI & ML) | Annamalai University | 2022 – 2026 | Pursuing |
 | Higher Secondary Education | ARG Academy Matriculation Higher Secondary School | 2020 – 2023 | 75% |
 
 </div>
